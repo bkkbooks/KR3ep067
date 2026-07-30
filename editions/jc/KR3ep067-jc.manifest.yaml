@@ -16,7 +16,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ep067_000-jc.yaml, hash: 'sha256:e0f95c628931bee26180909090c16fb6e211939f4fea3cb6b1f949d96e43dc03'}
+  - {seq: 0, filename: KR3ep067_000-jc.yaml, hash: 'sha256:7b49bf2600337c7f5ed4447e29022dafbb1764eceb293fd748ef425814a884cb'}
   - {seq: 1, filename: KR3ep067_001-jc.yaml, hash: 'sha256:bacf4768ebe0ab22847c8928f50cb9612d2e9489690a38a1201e20e28c66c193'}
   - {seq: 2, filename: KR3ep067_002-jc.yaml, hash: 'sha256:f749f6a8c64e37c9f3af342e74b69d3856d8d2caf401d06ba35e34eafdea327c'}
   - {seq: 3, filename: KR3ep067_003-jc.yaml, hash: 'sha256:a98401e22aa5fb1c1127497692f305670a177d347e392aebe22ea43d13f34b3e'}
@@ -32,7 +32,7 @@ assets:
   - {seq: 13, filename: KR3ep067_013-jc.yaml, hash: 'sha256:dbb931bab44f89ccf3b9d97acd0f6f65a1b74db584940acf92b5948f6e44caed'}
   - {seq: 14, filename: KR3ep067_014-jc.yaml, hash: 'sha256:23f4878befdd0743cc95f3872fd312de82307fef7a6fb10f1d8201f56326cee4'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep067_000-jc.markers.yaml, hash: 'sha256:372af43e8647e6cd1e78794deb776556c87ced4559f6976bfbac6fc5b7f8ebc7'}
+  - {seq: 0, role: markers, filename: assets/KR3ep067_000-jc.markers.yaml, hash: 'sha256:103e400ef308e15db84fc3c59a12ec4e5971a1b7d1c0b517622aca02299bc3e6'}
   - {seq: 1, role: markers, filename: assets/KR3ep067_001-jc.markers.yaml, hash: 'sha256:ab8d7d54360cf0ce93b74f43215b685b7462ea1aaf7d5f5259859c668bc88f4d'}
   - {seq: 2, role: markers, filename: assets/KR3ep067_002-jc.markers.yaml, hash: 'sha256:657986e3c69a8895c6fa65941b75ad85e83e2554b3667ba4fe38feddb4803557'}
   - {seq: 3, role: markers, filename: assets/KR3ep067_003-jc.markers.yaml, hash: 'sha256:b95362098275898d575a9404fdf66f1098366261713ed1949d18a83ba390d63b'}
@@ -52,7 +52,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep067_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 0
     - 203
   label: 序
@@ -63,8 +63,8 @@ table_of_contents:
     marker_id: KR3ep067_jc_000-d2.h1s1
     span:
     - body
-    - 0
-    - 202
+    - 203
+    - 405
   label: 題辭
   type: section
   level: 1
@@ -208,4 +208,4 @@ table_of_contents:
   label: 卷十四
   type: section
   level: 1
-hash: sha256:6dd9c70b0ed1f140a25722f5caface41ecb1dfe0b983dd37424e5b2aa3695089
+hash: sha256:57570a6f5973e08457fe96bd52aa20c60e78cc1b74d23dc254f733f7ab41c99a

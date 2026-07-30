@@ -16,7 +16,7 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep067_000.yaml, hash: 'sha256:7f57881bdb8d3474fa380fff7137e16a07d92b5d8b32c621d7086d16407a0b9b'}
+  - {seq: 0, filename: KR3ep067_000.yaml, hash: 'sha256:b4fe573f3219b4f69e080ac7f36fa50e74aacce4d2a0c3e6af0a9bca07498bb4'}
   - {seq: 1, filename: KR3ep067_001.yaml, hash: 'sha256:e053894fbf2928176631e46a4e0ade8f3351581a770cee95aaaa860d3b46fa77'}
   - {seq: 2, filename: KR3ep067_002.yaml, hash: 'sha256:98d4e00c616c3142e89c7ca22f7cea7bef158b0fbb0999e31c2179e46e3d23f3'}
   - {seq: 3, filename: KR3ep067_003.yaml, hash: 'sha256:47926b203e84b401e351b6d15fa68c4eb919525a3fd35791d7875fc34e2c62a2'}
@@ -32,7 +32,7 @@ assets:
   - {seq: 13, filename: KR3ep067_013.yaml, hash: 'sha256:b4ee7f461c5edaa3f47ead47f2c37f4a02344a5968c9f4f1f6753d74fc59a714'}
   - {seq: 14, filename: KR3ep067_014.yaml, hash: 'sha256:90edce8977183d0f33ed1e69b32383b32706da0d8867b7ede4bbeb44466994c2'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep067_000.markers.yaml, hash: 'sha256:eebc87428ef806c86a78971ff335d2ec12ea5681544e90c0119b4351a5197343'}
+  - {seq: 0, role: markers, filename: assets/KR3ep067_000.markers.yaml, hash: 'sha256:151b66ddea0bf5640ae70f1a21bd77fe6f9d1b4c7a365283a7c145d9811a5293'}
   - {seq: 1, role: markers, filename: assets/KR3ep067_001.markers.yaml, hash: 'sha256:bfbab481f119fdc424b96d7be4f605d1e592594745a76865c3ac7a218b106a65'}
   - {seq: 2, role: markers, filename: assets/KR3ep067_002.markers.yaml, hash: 'sha256:da3cd79d83ae46b8c3614aba5b001de59b005e64a99dc7cd4a49a9706f2e7302'}
   - {seq: 3, role: markers, filename: assets/KR3ep067_003.markers.yaml, hash: 'sha256:825493a89f2bfa4d4f2641005d7bdb1dc286fa5b080dcaf6e90b2faa00f0e25f'}
@@ -52,7 +52,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep067_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 0
     - 203
   label: 序
@@ -63,8 +63,8 @@ table_of_contents:
     marker_id: KR3ep067_jc_000-d2.h1s1
     span:
     - body
-    - 0
-    - 202
+    - 203
+    - 405
   label: 題辭
   type: section
   level: 1
@@ -208,7 +208,7 @@ table_of_contents:
   label: 卷十四
   type: section
   level: 1
-hash: sha256:f803c870c6eee175cc5ad0f4e642a6ec6c9883410ccddb1b768c67f9bd2f7952
+hash: sha256:d83af18dade77528a4429166f08fd3e2283d405588d4449fbc1414c600919ed4
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
